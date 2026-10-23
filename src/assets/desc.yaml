@@ -61,29 +61,29 @@ International:
     year: 2026
     month: 10
     title: Modeling Participant Behavior Across Utterances and Silent Intervals for Engagement Estimation of Individuals with ASD
-    booktitle: In Proceedings of the 28th International Conference on Multimodal Interaction (ICMI2026), pp. XX, Napoli, Italy, 2026.
+    booktitle: In Proceedings of the 28th International Conference on Multimodal Interaction (ICMI2026), pp. 96–100, Napoli, Italy, 2026.
     author: ["Hiyori Toda*", "Jie Zeng*", "Fumio Nihei", "Chihiro Takayama", "Ryo Ishii", "Masatsugu Tsujii", "Yukiko I. Nakano"]
     link: https://doi.org/10.1145/3776591.3832510
-    # pdf: TODO
-    add: '<span>* Both authors contributed equally to this research.</span>'
+    pdf: https://dl.acm.org/doi/epdf/10.1145/3776591.3832510
+    add: '<span>* Both authors contributed equally to this research. <a href="https://github.com/IUI-Lab/ASD-Engagement-ICMI2026" target="_blank" rel="noopener noreferrer">GitHub</a></span>'
 
   -
     year: 2026
     month: 10
     title: Analyzing Speaker-Role Representations in LLMs for Group Discussions
-    booktitle: In Proceedings of the International Workshop on Collective States in Multimodal Interaction, in the 28th ACM International Conference on Multimodal Interaction (ICMI2026), pp. XX, Napoli, Italy, 2026.
+    booktitle: In Proceedings of the International Workshop on Collective States in Multimodal Interaction, in the 28th ACM International Conference on Multimodal Interaction (ICMI2026), pp. 260-264, Napoli, Italy, 2026.
     author: ["Kazuki Nakaya", "Jie Zeng", "Fumio Nihei", "Yukiko I. Nakano"]
-    # link: TODO
-    # pdf: TODO
+    link: https://dl.acm.org/doi/10.1145/3776591.3837050
+    pdf: https://dl.acm.org/doi/epdf/10.1145/3776591.3837050
 
   -
     year: 2026
     month: 8
     title: A Conversational Agent for Motivational Interviewing with Summary Prediction
-    booktitle: In Proceedings of the 35th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN2026), Fukuoka, Japan, 2026.
+    booktitle: In Proceedings of the IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN2026), pp. 1614-1619, Kitakyushu, Japan, 2026.
     author: ["Hiroki Tsuchiya", "Fumio Nihei", "Jie Zeng", "Yukiko I. Nakano"]
-    # link: TODO
-    # pdf: TODO
+    link: https://doi.org/10.1109/RO-MAN72286.2026.11714830
+    # pdf: 
     # add:
 
   -
