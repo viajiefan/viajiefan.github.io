@@ -52,10 +52,11 @@ International:
     year: 2026
     month: 10
     title: Training Lightweight PII Detectors via Rubric-Guided Contrastive Data Synthesis
-    booktitle: In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP2026), Industry Track, pp. XX, Budapest, Hungary, 2026.
+    booktitle: In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP2026), Industry Track, pp. 4090-4104, Budapest, Hungary, 2026.
     author: ["Shota Ekuni", "Jie Zeng", "Yohei Kobashi", "Takeshi Kojima", "Yusuke Iwasawa", "Yutaka Matsuo"]
-    # link: TODO 
-    # pdf: TODO
+    link: https://aclanthology.org/2026.emnlp-industry.242
+    pdf: https://aclanthology.org/2026.emnlp-industry.242.pdf
+    add: '<span><a href="https://github.com/ekunish/emnlp2026-code" target="_blank" rel="noopener noreferrer">GitHub</a></span>'
 
   -
     year: 2026
