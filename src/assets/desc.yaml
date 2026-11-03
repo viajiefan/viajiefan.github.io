@@ -95,7 +95,7 @@ International:
     author: ["Jie Zeng", "Yukiko I. Nakano"]
     link: https://doi.org/10.18653/v1/2026.findings-acl.2063
     pdf: https://aclanthology.org/2026.findings-acl.2063.pdf
-    add: '<span><a href="https://github.com/IUI-Lab/schema-guided-mi" target="_blank" rel="noopener noreferrer">GitHub</a></span>'
+    add: '<span><a href="https://github.com/IUI-Lab/schema-guided-mi" target="_blank" rel="noopener noreferrer">GitHub</a> <span><a href="https://arxiv.org/abs/2508.20635" target="_blank" rel="noopener noreferrer">arXiv</a></span>'
     awardtag:
 
   -
@@ -180,15 +180,6 @@ Preprints:
     author: ["Kouki Yuki", "Jie Zeng", "Kyoko Ogawa", "Ryunosuke Ikeda", "Yohei Kobash", "Takeshi Kojima", "Ikuya Yamada", "Yusuke Iwasawa", "Yutaka Matsuo"]
     link: https://arxiv.org/abs/2608.13854
     pdf: https://arxiv.org/pdf/2608.13854
-
-  -
-    year: 2025
-    month: 8
-    title: Schema-Guided Response Generation using Multi-Frame Dialogue State for Motivational Interviewing Systems
-    booktitle: arXiv:2508.20635
-    author: ["Jie Zeng", "Yukiko I. Nakano"]
-    link: https://arxiv.org/abs/2508.20635
-    pdf: https://arxiv.org/pdf/2508.20635
 
 
 Domestic:
